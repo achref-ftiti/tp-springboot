@@ -1,0 +1,16 @@
+student-crud/node_modules/
+student-crud/dist/
+student-crud/.angular/
+student-crud/.idea/
+student-crud/.vscode/
+student-crud/package-lock.json
+
+student-api/target/
+student-api/data/
+student-api/.mvn/wrapper/maven-wrapper.jar
+student-api/.idea/
+student-api/.vscode/
+
+*.log
+.DS_Store
+
